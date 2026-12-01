@@ -6,7 +6,8 @@
   'use strict';
   var APPS = [
     { name: 'Allmighty', desc: 'Bot para Discord', href: '/#allmighty' },
-    { name: 'XHANNIZER0', desc: 'App gratis para Windows', href: '/xhannizer0' }
+    { name: 'XHANNIZER0', desc: 'App gratis para Windows', href: '/xhannizer0' },
+    { name: 'Xhanni Haze', desc: 'Panel de escritorio para Windows', href: 'https://github.com/Xanssj/XhanniHaze', external: true }
   ];
 
   var root = document.querySelector('[data-apps-menu]');
@@ -14,7 +15,7 @@
 
   var path = location.pathname.replace(/\/+$/, '').replace(/\.html$/, '') || '/';
   function isCurrent(href) {
-    if (href.indexOf('#') !== -1) return false; // los enlaces a una sección no son "página actual"
+    if (/^https?:\/\//i.test(href) || href.indexOf('#') !== -1) return false;
     return path === href.replace(/\/+$/, '');
   }
 
@@ -37,6 +38,7 @@
     var a = document.createElement('a');
     a.className = 'apps-item';
     a.href = app.href;
+    if (app.external) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
     var n = document.createElement('strong');
     n.textContent = app.name;
     var d = document.createElement('span');

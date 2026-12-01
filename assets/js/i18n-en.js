@@ -15,6 +15,14 @@ window.XH_I18N_EN = {
     // menú Apps del navbar (lista en assets/js/apps-menu.js)
     'Bot para Discord': 'Discord bot',
     'App gratis para Windows': 'Free app for Windows',
+    'Panel de escritorio para Windows': 'Desktop panel for Windows',
+    'App Xhanni Haze': 'Xhanni Haze app',
+    'Los iconos de tu escritorio en un panel estilo Apple con buscador. Gratis y GPLv3 para Windows.': 'Your desktop icons in an Apple-style panel with search. Free and GPLv3 for Windows.',
+    'Los iconos de tu escritorio en un panel estilo Apple con buscador.': 'Your desktop icons in an Apple-style panel with search.',
+    'Panel desplegable desde el borde superior': 'Drop-down panel from the top edge',
+    'Buscador instantáneo de apps y archivos': 'Instant search for apps and files',
+    'Código abierto (GPLv3) para Windows': 'Open source (GPLv3) for Windows',
+    'Ver en GitHub': 'View on GitHub',
     // ---------- portada del estudio y tarjeta de ofertas de la tienda
     'xhanni — Software a medida y Allmighty, el bot para Discord': 'xhanni — Custom software and Allmighty, the Discord bot',
     'Cómo trabajamos': 'How we work',
