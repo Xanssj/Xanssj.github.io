@@ -7,7 +7,7 @@
   var APPS = [
     { name: 'Allmighty', desc: 'Bot para Discord', href: '/#allmighty' },
     { name: 'XHANNIZER0', desc: 'App gratis para Windows', href: '/xhannizer0' },
-    { name: 'Xhanni Haze', desc: 'Panel de escritorio para Windows', href: 'https://github.com/Xanssj/XhanniHaze', external: true }
+    { name: 'Xhanni Haze', desc: 'Panel de escritorio para Windows', href: '/xhannihaze' }
   ];
 
   var root = document.querySelector('[data-apps-menu]');

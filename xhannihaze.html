@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xhanni Haze — Tu escritorio en un panel con buscador | xhanni</title>
+  <link rel="canonical" href="https://xanssj.github.io/xhannihaze">
+  <meta name="description" content="App gratuita y de código abierto para Windows 10 y 11: los iconos de tu escritorio en un panel que baja desde el borde superior, con buscador instantáneo. Sin anuncios, sin cuentas y sin telemetría.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://xanssj.github.io/xhannihaze">
+  <meta property="og:title" content="Xhanni Haze — Tu escritorio en un panel con buscador">
+  <meta property="og:description" content="Tus iconos en un panel que baja desde el borde superior, sin minimizar nada. Gratis y de código abierto.">
+  <meta property="og:image" content="https://xanssj.github.io/assets/images/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Xhanni Haze, la app de xhanni para tener el escritorio a mano">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <script src="assets/js/i18n-en.js?v=44"></script>
+  <script src="assets/js/prefs.js?v=8"></script>
+  <link rel="stylesheet" href="assets/css/ui.css?v=28">
+  <link rel="stylesheet" href="assets/css/site.css?v=36">
+  <link rel="stylesheet" href="assets/css/xhannizer0.css?v=1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Xhanni Haze",
+    "operatingSystem": "Windows 10, Windows 11",
+    "applicationCategory": "UtilitiesApplication",
+    "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+    "downloadUrl": "https://github.com/Xanssj/XhanniHaze/releases/latest",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "author": { "@type": "Organization", "name": "Xhanni Studios", "url": "https://xanssj.github.io" }
+  }
+  </script>
+  <link rel="stylesheet" href="assets/css/static.css?v=1">
+</head>
+<body>
+  <header class="navbar site-header island">
+    <div class="navbar-inner">
+      <a href="/" class="wordmark" aria-label="xhanni, inicio">xhanni</a>
+      <nav class="nav-links site-nav" id="mainNav" aria-label="Principal">
+        <a href="/#servicios">Servicios</a>
+        <div class="apps-menu" data-apps-menu></div>
+        <a href="/#estudio">Estudio</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://github.com/Xanssj/XhanniHaze/releases/latest" class="btn btn-sm btn-primary">Descargar</a>
+      </div>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== Portada ==================== -->
+    <section class="hero xz-hero" id="inicio">
+      <div class="wrap">
+        <img class="xz-app-icon" src="assets/images/xhannihaze/icono.png" width="88" height="88" alt="">
+        <p class="t-eyebrow">App gratis para Windows · Xhanni Haze</p>
+        <h1 class="t-hero">Tu escritorio, a un gesto.</h1>
+        <p class="t-lead">Tus iconos en un panel que baja desde el borde superior, sin minimizar nada. Con buscador, liviana y de código abierto.</p>
+        <div class="hero-actions">
+          <a href="https://github.com/Xanssj/XhanniHaze/releases/latest" class="btn btn-primary btn-lg">Descargar para Windows</a>
+          <a href="#funciones" class="link-arrow">Ver qué hace</a>
+        </div>
+        <p class="t-caption xz-meta">Windows 10 y 11 de 64 bits · Sin instalador · Código abierto (GPLv3)</p>
+      </div>
+      <figure class="xz-shot xz-shot-hero" data-xh-reveal>
+        <img src="assets/images/xhannihaze/demo.gif" width="640" height="430" alt="Demostración de Xhanni Haze: el panel baja desde el borde superior, se busca una app y se cierra arrastrándolo hacia la barra">
+      </figure>
+    </section>
+
+    <!-- ==================== Funciones ==================== -->
+    <section class="section section-alt" id="funciones">
+      <div class="wrap">
+        <div class="section-head" data-xh-reveal>
+          <p class="t-eyebrow">Qué hace</p>
+          <h2 class="t-large">Todo tu escritorio, sin despejar la pantalla.</h2>
+          <p class="t-lead">Abre lo que necesitas encima de cualquier ventana y vuelve a lo que estabas haciendo.</p>
+        </div>
+        <div class="features">
+          <article class="feature feature-wide" data-xh-reveal>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 8.5h8"/><rect x="7" y="12" width="3" height="3" rx="0.7"/><rect x="14" y="12" width="3" height="3" rx="0.7"/></svg>
+            <h3>Un panel desde el borde superior</h3>
+            <p>Acerca el cursor al centro del borde de arriba o pulsa <strong>Ctrl+Shift+Espacio</strong>. El panel baja sobre cualquier ventana con tus iconos, carpetas y accesos directos.</p>
+          </article>
+          <article class="feature" data-xh-reveal>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <h3>Buscador instantáneo</h3>
+            <p>Toca la lupa o empieza a escribir. Filtra sin importar mayúsculas ni tildes, y Enter abre el primer resultado.</p>
+          </article>
+          <article class="feature" data-xh-reveal>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M3 3l18 18"/></svg>
+            <h3>Escritorio despejado</h3>
+            <p>Oculta o muestra los iconos reales del escritorio con un clic, sin mover ni borrar tus archivos.</p>
+          </article>
+          <article class="feature" data-xh-reveal>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+            <h3>Cierre rápido</h3>
+            <p>Pulsa Esc, haz clic fuera o arrastra el panel hacia la barra de arriba para guardarlo.</p>
+          </article>
+          <article class="feature" data-xh-reveal>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg>
+            <h3>Ajustes sin archivos</h3>
+            <p>Desde la bandeja cambias el atajo, el tamaño del panel, el inicio con Windows y los avisos de versiones nuevas.</p>
+          </article>
+          <article class="feature feature-wide" data-xh-reveal>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg>
+            <h3>Cero gasto mientras juegas</h3>
+            <p>Cuando un juego o una app ocupa la pantalla completa, Xhanni Haze se aparta y no consume procesador. Respeta el modo claro u oscuro de Windows, el alto contraste y la opción de reducir movimiento.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Capturas ==================== -->
+    <section class="section" id="capturas">
+      <div class="wrap">
+        <div class="section-head" data-xh-reveal>
+          <p class="t-eyebrow">Así se ve</p>
+          <h2 class="t-large">Claro u oscuro, como tu Windows.</h2>
+        </div>
+        <div class="xz-gallery">
+          <figure class="xz-shot" data-xh-reveal>
+            <img src="assets/images/xhannihaze/panel-oscuro.png" loading="lazy" alt="Panel de Xhanni Haze en modo oscuro con Explorador, Bloc de notas, Calculadora y otras apps">
+            <figcaption class="t-caption">Modo oscuro.</figcaption>
+          </figure>
+          <figure class="xz-shot" data-xh-reveal>
+            <img src="assets/images/xhannihaze/panel-claro.png" loading="lazy" alt="Panel de Xhanni Haze en modo claro con los mismos accesos">
+            <figcaption class="t-caption">Modo claro.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Confianza ==================== -->
+    <section class="section section-alt" id="confianza">
+      <div class="wrap">
+        <div class="section-head" data-xh-reveal>
+          <p class="t-eyebrow">Por qué confiar</p>
+          <h2 class="t-large">Pequeña, abierta y sin trucos.</h2>
+        </div>
+        <div class="features">
+          <article class="feature" data-xh-reveal>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <h3>Sin telemetría</h3>
+            <p>Sin cuentas ni publicidad. Lo único que consulta en internet es si hay una versión nueva en GitHub, y puedes apagarlo en Ajustes.</p>
+          </article>
+          <article class="feature" data-xh-reveal>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+            <h3>Descarga verificable</h3>
+            <p>Cada versión trae su huella SHA-256 para comprobar que el archivo es el que compiló GitHub.</p>
+          </article>
+          <article class="feature" data-xh-reveal>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>
+            <h3>Código abierto</h3>
+            <p>El código está en GitHub con licencia GNU GPLv3 para que cualquiera lo revise.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Preguntas ==================== -->
+    <section class="section" id="preguntas">
+      <div class="wrap xz-narrow">
+        <div class="section-head" data-xh-reveal>
+          <p class="t-eyebrow">Preguntas frecuentes</p>
+          <h2 class="t-large">Lo que más nos preguntan.</h2>
+        </div>
+        <div class="xz-faq">
+          <details>
+            <summary>¿Es gratis?</summary>
+            <p>Sí, completa y sin publicidad. No necesitas cuenta.</p>
+          </details>
+          <details>
+            <summary>¿Qué versión descargo?</summary>
+            <p>La que termina en <strong>-win-x64.exe</strong>: funciona sin instalar nada más. La versión <strong>ligero</strong> pesa mucho menos, pero necesita el .NET 8 Desktop Runtime.</p>
+          </details>
+          <details>
+            <summary>¿Por qué Windows dice «Windows protegió su PC»?</summary>
+            <p>Aparece con apps nuevas que todavía no tienen firma de código. Toca <strong>Más información → Ejecutar de todas formas</strong>.</p>
+          </details>
+          <details>
+            <summary>¿Mueve o borra mis archivos?</summary>
+            <p>No. Solo muestra lo que ya tienes en el escritorio y, si quieres, oculta los iconos sin tocar los archivos.</p>
+          </details>
+          <details>
+            <summary>¿Cómo cambio el atajo de teclado?</summary>
+            <p>Clic derecho en el icono de Xhanni Haze en la bandeja → <strong>Ajustes…</strong> → <strong>Atajo para abrir el panel</strong>.</p>
+          </details>
+          <details>
+            <summary>Algo no funciona, ¿qué hago?</summary>
+            <p>Cuéntanos en GitHub con la plantilla <strong>Reportar un problema</strong> o pasa por nuestro Discord.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Cierre ==================== -->
+    <section class="section closing">
+      <div class="wrap">
+        <h2 class="t-hero" data-xh-reveal>Tu escritorio, siempre a mano.</h2>
+        <p class="t-lead" data-xh-reveal>Descárgala gratis y, si algo falla, te ayudamos en Discord.</p>
+        <div class="hero-actions" data-xh-reveal>
+          <a href="https://github.com/Xanssj/XhanniHaze/releases/latest" class="btn btn-primary btn-lg">Descargar para Windows</a>
+          <a href="https://github.com/Xanssj/XhanniHaze" class="link-arrow" target="_blank" rel="noopener">Código en GitHub</a>
+          <a href="https://discord.gg/QKmUekvX2X" class="link-arrow" target="_blank" rel="noopener">Soporte en Discord</a>
+        </div>
+      </div>
+    </section>
+</main>
+
+  <footer class="footer">
+    <div class="footer-inner footer-inner--4">
+      <div class="footer-brand">
+        <span class="wordmark">xhanni</span>
+        <p>Ingeniería de software a medida, desde el Cono Sur para todo el mundo.</p>
+        <div class="footer-social">
+          <a href="https://discord.gg/QKmUekvX2X" target="_blank" rel="noopener" aria-label="Discord"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.52l-.6 1.25a18.3 18.3 0 0 0-5.48 0 12.6 12.6 0 0 0-.61-1.25 19.7 19.7 0 0 0-4.88 1.52C.53 9.050-.32 13.58.1 18.06a19.9 19.9 0 0 0 6.09 3.06c.46-.63.87-1.3 1.22-2a13 13 0 0 1-1.92-.92l.37-.29a14.2 14.2 0 0 0 12.1 0l.37.29c-.6.36-1.25.67-1.92.92.36.7.77 1.37 1.22 2a19.8 19.8 0 0 0 6.06-3.06c.5-5.18-.84-9.68-3.55-13.69zM8.02 15.33c-1.18 0-2.16-1.080-2.16-2.42s.96-2.42 2.16-2.42 2.18 1.1 2.16 2.42c0 1.34-.96 2.42-2.16 2.42zm7.96 0c-1.18 0-2.15-1.08-2.15-2.42s.95-2.42 2.15-2.42 2.18 1.1 2.16 2.42c0 1.34-.95 2.42-2.16 2.42z"/></svg></a>
+          <a href="https://x.com/TtvXan" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.970 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></a>
+          <a href="https://github.com/Xanssj" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.82-.26.82-.57v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .32.21.69.82.57A12 12 0 0 0 12 .3"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3>Allmighty</h3>
+        <a href="/#allmighty">El bot</a>
+        <span class="xh-soon" aria-disabled="true">Planes y ofertas <em class="xh-soon-tag">Próximamente</em></span>
+        <a href="comandos">Comandos</a>
+      </div>
+      <div>
+        <h3>Estudio</h3>
+        <a href="/#servicios">Servicios</a>
+        <a href="xhannizer0">XHANNIZER0</a>
+        <a href="xhannihaze">Xhanni Haze</a>
+        <a href="nosotros">Nosotros</a>
+        <a href="mailto:contacto@xhannistudios.org">Contacto</a>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <a href="terminos">Términos y condiciones</a>
+        <a href="privacidad">Privacidad</a>
+        <a href="cookies">Cookies</a>
+        <a href="reembolsos">Reembolsos</a>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span>© 2026 xhanni. Todos los derechos reservados.</span>
+      <a href="mailto:contacto@xhannistudios.org">contacto@xhannistudios.org</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/apps-menu.js?v=3"></script>
+  <script src="assets/js/main.js?v=32"></script>
+  <script src="assets/js/motion.js?v=2"></script>
+  <script src="assets/js/navidad.js?v=5"></script>
+</body>
+</html>
